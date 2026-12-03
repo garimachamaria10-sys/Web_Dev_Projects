@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NestHaven - Real Estate Listing Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#" class="brand-logo">Nest<span>Haven</span></a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#properties">Properties</a></li>
+          <li><a href="#agents">Agents</a></li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#contact" class="nav-btn">Schedule Visit</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero-banner">
+      <div class="hero-overlay">
+        <div class="container hero-content">
+          <h1>Find Your Dream Home</h1>
+          <p>Explore verified apartments, modern villas, and commercial spaces across prime neighborhoods.</p>
+          <a href="#properties" class="btn-primary">Browse Listings</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="search-bar-section" aria-label="Quick Property Search">
+      <div class="container">
+        <form class="quick-search-form" action="#properties" method="get">
+          <div class="search-field">
+            <label for="search-location" class="sr-only">Location</label>
+            <input type="text" id="search-location" name="location" placeholder="Enter city or locality...">
+          </div>
+
+          <div class="search-field">
+            <label for="search-price" class="sr-only">Price Range</label>
+            <select id="search-price" name="price">
+              <option value="">Price Range</option>
+              <option value="under-150k">Under $150,000</option>
+              <option value="150k-350k">$150,000 – $350,000</option>
+              <option value="350k-plus">$350,000+</option>
+            </select>
+          </div>
+
+          <div class="search-field">
+            <label for="search-beds" class="sr-only">Bedrooms</label>
+            <select id="search-beds" name="beds">
+              <option value="">Bedrooms</option>
+              <option value="1">1 BHK</option>
+              <option value="2">2 BHK</option>
+              <option value="3">3 BHK</option>
+              <option value="4">4+ BHK</option>
+            </select>
+          </div>
+
+          <div class="search-field">
+            <label for="search-type" class="sr-only">Property Type</label>
+            <select id="search-type" name="type">
+              <option value="">Property Type</option>
+              <option value="apartment">Apartment</option>
+              <option value="villa">Independent Villa</option>
+              <option value="penthouse">Penthouse</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn-primary search-submit">Search</button>
+        </form>
+      </div>
+    </section>
+
+    <section id="properties" class="section-padding">
+      <div class="container">
+        <h2 class="section-title">Latest Properties</h2>
+        <p class="section-subtitle">Handpicked residential listings ready for immediate move-in</p>
+
+        <div class="listings-layout">
+          <aside class="filter-sidebar" aria-label="Filter Properties">
+            <h3>Filter Listings</h3>
+
+            <div class="filter-group">
+              <h4>Listing Status</h4>
+              <label><input type="checkbox" checked> For Sale</label>
+              <label><input type="checkbox"> For Rent</label>
+              <label><input type="checkbox"> New Launch</label>
+            </div>
+
+            <div class="filter-group">
+              <h4>Property Type</h4>
+              <label><input type="checkbox" checked> Apartment</label>
+              <label><input type="checkbox" checked> Villa / Duplex</label>
+              <label><input type="checkbox"> Studio Loft</label>
+            </div>
+
+            <div class="filter-group">
+              <h4>Amenities</h4>
+              <label><input type="checkbox" checked> Covered Parking</label>
+              <label><input type="checkbox"> Clubhouse &amp; Gym</label>
+              <label><input type="checkbox"> 24/7 Security</label>
+            </div>
+          </aside>
+
+          <div class="grid-3">
+            <article class="card prop-card">
+              <span class="prop-badge">For Sale</span>
+              <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=600&q=80" alt="Modern two-story wooden and glass villa at dusk">
+              <div class="card-body">
+                <span class="prop-loc">Greenview Enclave, Sector 42</span>
+                <h3>Oakwood Modern Villa</h3>
+                <p class="prop-specs">4 Beds &bull; 3 Baths &bull; 2,850 sq.ft</p>
+                <div class="prop-footer">
+                  <span class="price">$420,000</span>
+                  <a href="#contact" class="btn-outline">Inquire</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card prop-card">
+              <span class="prop-badge rent-badge">For Rent</span>
+              <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" alt="Bright contemporary apartment kitchen and living area">
+              <div class="card-body">
+                <span class="prop-loc">Riverfront Heights, Downtown</span>
+                <h3>Skyline 3BHK Apartment</h3>
+                <p class="prop-specs">3 Beds &bull; 2 Baths &bull; 1,680 sq.ft</p>
+                <div class="prop-footer">
+                  <span class="price">$2,150/mo</span>
+                  <a href="#contact" class="btn-outline">Inquire</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="card prop-card">
+              <span class="prop-badge">Featured</span>
+              <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=600&q=80" alt="White minimalist home with landscaped patio">
+              <div class="card-body">
+                <span class="prop-loc">Maple Residency, West End</span>
+                <h3>Cedar Courtyard Duplex</h3>
+                <p class="prop-specs">3 Beds &bull; 3 Baths &bull; 2,100 sq.ft</p>
+                <div class="prop-footer">
+                  <span class="price">$315,000</span>
+                  <a href="#contact" class="btn-outline">Inquire</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="agents" class="section-padding bg-light">
+      <div class="container">
+        <h2 class="section-title">Featured Agents</h2>
+        <p class="section-subtitle">Connect with certified local property advisors</p>
+
+        <div class="grid-3">
+          <article class="card agent-card">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=300&q=80" alt="Portrait of senior real estate agent Vikramaditya Rao" class="agent-avatar">
+            <h3>Vikramaditya Rao</h3>
+            <span class="agent-role">Senior Property Advisor</span>
+            <p>10+ years of experience in luxury villas and gated residential communities.</p>
+          </article>
+
+          <article class="card agent-card">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=300&q=80" alt="Portrait of residential specialist Meera Krishnan" class="agent-avatar">
+            <h3>Meera Krishnan</h3>
+            <span class="agent-role">Residential Specialist</span>
+            <p>Focused on family apartments, first-time homebuyers, and smooth documentation.</p>
+          </article>
+
+          <article class="card agent-card">
+            <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=300&q=80" alt="Portrait of commercial expert Rohan Deshmukh" class="agent-avatar">
+            <h3>Rohan Deshmukh</h3>
+            <span class="agent-role">Investment &amp; Commercial Expert</span>
+            <p>Advising buyers on high-yield rental properties and commercial spaces.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="why-us" class="section-padding">
+      <div class="container">
+        <h2 class="section-title">Why Choose Us</h2>
+        <p class="section-subtitle">Transparent listings and end-to-end support from site visit to registration</p>
+
+        <div class="grid-4">
+          <div class="feature-box">
+            <h3>Verified Listings</h3>
+            <p>Every property is physically inspected with clear title documentation.</p>
+          </div>
+          <div class="feature-box">
+            <h3>24/7 Support</h3>
+            <p>Dedicated relationship managers available to assist with queries and visits.</p>
+          </div>
+          <div class="feature-box">
+            <h3>Wide Selection</h3>
+            <p>Filter across budgets, neighborhoods, and ready-to-move options effortlessly.</p>
+          </div>
+          <div class="feature-box">
+            <h3>Zero Hidden Fees</h3>
+            <p>Clear pricing breakdowns and direct owner or builder negotiations.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-banner" aria-label="Company Track Record">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <strong>1,200+</strong>
+          <span>Properties Sold</span>
+        </div>
+        <div class="stat-item">
+          <strong>350+</strong>
+          <span>Happy Families</span>
+        </div>
+        <div class="stat-item">
+          <strong>15</strong>
+          <span>Years Experience</span>
+        </div>
+        <div class="stat-item">
+          <strong>30</strong>
+          <span>Expert Agents</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section-padding bg-light">
+      <div class="container contact-wrapper">
+        <div class="contact-info">
+          <h2>Schedule a Property Visit</h2>
+          <p>Share your preferred location and budget. One of our advisors will arrange a guided site tour for you.</p>
+          <ul class="contact-list">
+            <li><strong>Phone:</strong> +1 (800) 442-8890</li>
+            <li><strong>Email:</strong> advisory@nesthaven.com</li>
+            <li><strong>Office:</strong> 210 Crestview Avenue, Suite 14</li>
+          </ul>
+        </div>
+
+        <form class="inquiry-form" action="#" method="post">
+          <div class="form-group">
+            <label for="buyer-name">Full Name *</label>
+            <input type="text" id="buyer-name" name="name" placeholder="Enter your full name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="buyer-email">Email Address *</label>
+            <input type="email" id="buyer-email" name="email" placeholder="you@example.com" required>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="interest-type">Looking To *</label>
+              <select id="interest-type" name="interest" required>
+                <option value="">Select option</option>
+                <option value="buy">Buy a Property</option>
+                <option value="rent">Rent a Property</option>
+                <option value="sell">List My Property</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="visit-date">Preferred Visit Date *</label>
+              <input type="date" id="visit-date" name="visit-date" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="requirements">Property Requirements</label>
+            <textarea id="requirements" name="requirements" rows="3" placeholder="Preferred locality, BHK size, or budget details"></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary btn-full">Book Site Visit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#" class="brand-logo footer-logo">Nest<span>Haven</span></a>
+        <p class="footer-desc">Helping families and investors find verified homes and properties since 2011.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#properties">Latest Properties</a></li>
+          <li><a href="#agents">Featured Agents</a></li>
+          <li><a href="#why-us">Why Choose Us</a></li>
+          <li><a href="#contact">Schedule Visit</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+              <circle cx="12" cy="12" r="4"></circle>
+              <circle cx="17.5" cy="6.5" r="1"></circle>
+            </svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="5" width="20" height="14" rx="4"></rect>
+              <polygon points="10 9 15 12 10 15 10 9"></polygon>
+            </svg>
+          </a>
+          <a href="#" aria-label="X">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4l16 16M20 4L4 20"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 NestHaven Real Estate. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
